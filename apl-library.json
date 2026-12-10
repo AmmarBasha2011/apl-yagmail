@@ -3,7 +3,7 @@
  "package": "yagmail",
  "version": "1.0.0",
  "title": "مكتبة yagmail للغة APL",
- "description": "مكتبة yagmail للغة APL. كلمات عربية للغة APL تلف حزمة yagmail.",
+ "description": "إرسال البريد عبر Gmail بسهولة بأسماء عربية: المرفقات والترويسات.",
  "entry": "yagmail_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
